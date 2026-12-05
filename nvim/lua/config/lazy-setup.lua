@@ -36,6 +36,9 @@ require('lazy').setup {
     enabled = true,
     notify = false
   },
+  install = {
+    colorscheme = { 'tokyo' },
+  },
   checker = {
     enabled = true,
     notify = false
