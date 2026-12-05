@@ -21,3 +21,6 @@ nvim/lua/specs/java.lua
 # vim session files
 Session.vim
 .session.vim
+
+# github
+.github
