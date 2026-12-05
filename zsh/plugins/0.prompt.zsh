@@ -4,16 +4,6 @@ setopt PROMPT_CR
 setopt PROMPT_SP
 export PROMPT_EOL_MARK=''
 
-# Set username and hostname
-function _prompt_user {
-  echo '%n@%m '
-}
-
-# Set dir
-function _prompt_dir {
-  echo $'%1~ '
-}
-
 # Set vi mode - insert or command
 function _prompt_mode {
   local MODE_NORMAL='>'
@@ -32,8 +22,8 @@ function _mode_cursor {
 }
 
 function zle-line-init zle-keymap-select {
-  # Draw prompt
-  PROMPT="$(_prompt_user)$(_prompt_dir)$(_prompt_mode) %b"
+  # [username]@[hostname] [directory] [$>]
+  PROMPT="%n@%m %1~ $(_prompt_mode) %b"
   RPROMPT=""
   _mode_cursor
   zle reset-prompt
