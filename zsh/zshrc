@@ -127,15 +127,12 @@ bindkey '^z' _fg_vim
 # Aliases {{{
 
 alias tmux='tmux -2' # "Force tmux to assume the terminal supports 256 colours."
-alias tt='task n'
 alias vi='nvim'
 alias vim='nvim'
 alias vimdiff='nvim -d'
 alias b='br'
-alias c='tty-clock -S -c -b -s'
 alias bat='batcat'
-alias lig='lazygit'
-alias fd='fdfind'
+alias rig='tig'
 
 hash -d zdir=$ZSH_DIR
 hash -d dotfiles=$DOTFILES
