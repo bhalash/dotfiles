@@ -36,6 +36,10 @@ if [[ ! -v XDG_DATA_HOME ]]; then
   export XDG_DATA_HOME="$HOME/.local/share"
 fi
 
+if [[ -d $HOME/.local/bin ]]; then
+  path+=($HOME/.local/bin)
+fi
+
 # }}}
 
 # ZSH: Autoload {{{
