@@ -18,7 +18,7 @@ function __get_bookmark_list {
 }
 
 function __cd_bookmark {
-  local selected_bookmark=$(printf '%s\n' "${BOOKMARKS[@]}" | sort | uniq | fzf)
+  local selected_bookmark=$(printf '%s\n' "${BOOKMARKS[@]}" | sort -g | uniq | fzf)
 
   if [[ $selected_bookmark != '' ]]; then
     builtin cd $selected_bookmark
