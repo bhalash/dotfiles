@@ -17,6 +17,7 @@ vim
 
 # work stuff
 nvim/lua/specs/java.lua
+nvim/keymaps/
 
 # vim session files
 Session.vim

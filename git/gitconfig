@@ -12,12 +12,15 @@
 [alias]
   # pull
   p = pull
+  j = pull
   # push
   u = push
+  k = push
   uf = push --force
+  kk = push --force
   # rebase
-  rb = "!_rebase() { git pull origin ${1:-main} --rebase; }; _rebase"
-  rbu = "!_rebase_push() { git pull origin ${1:-main} --rebase && git push --force; }; _rebase_push"
+  rb = rebase
+  rp = "!_rebase() { git pull origin ${1:-main} --rebase; }; _rebase"
   # commit
   m = commit
   mm = commit -m
@@ -33,6 +36,7 @@
   t = stash
   aa = add .
   br = symbolic-ref --short HEAD
+  bm = b -m
   branchname = symbolic-ref --short HEAD
   cp = cherry-pick
   # util
