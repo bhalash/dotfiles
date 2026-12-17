@@ -53,14 +53,14 @@ return {
     local snacks = require'snacks'
 
     -- various pickers
-    vim.keymap.set('n', '<leader><space>', snacks.picker.files)
-    vim.keymap.set('n', '<leader><tab>', snacks.picker.explorer)
-    vim.keymap.set('n', '<leader>b', snacks.picker.buffers)
-    vim.keymap.set('n', 'q:', snacks.picker.command_history)
+    vim.keymap.set('n', '<leader><space>', snacks.picker.files, { desc = 'Open files picker.' })
+    vim.keymap.set('n', '<leader>t', snacks.picker.explorer, { desc = 'Open explorer picker.' })
+    vim.keymap.set('n', '<leader>d', snacks.picker.buffers, { desc = 'Open buffers picker.' })
+    vim.keymap.set('n', 'q:', snacks.picker.command_history, { desc = 'Open command history picker.' })
 
-    vim.keymap.set('n', '<leader>/', function() snacks.picker.lines({ layout = 'select' }) end)
-    vim.keymap.set('n', '<leader>g', function() snacks.picker.grep_word({ layout = 'telescope' }) end)
-    vim.keymap.set('n', '<leader>m', function() snacks.picker.colorschemes({ layout = 'bottom' }) end)
+    vim.keymap.set('n', '<leader>/', function() snacks.picker.lines({ layout = 'select' }) end, { desc = 'Open buffer lines search picker.' })
+    vim.keymap.set('n', '<leader>f', function() snacks.picker.grep_word({ layout = 'telescope' }) end, { desc = 'Open project grep word picker.' })
+    vim.keymap.set('n', '<leader>g', function() snacks.picker.colorschemes({ layout = 'bottom' }) end, { desc = 'Open colorschemes picker.' })
 
     vim.keymap.set('n', '<leader><enter>', function()
       snacks.picker.recent({
@@ -72,7 +72,7 @@ return {
           }
         }
       })
-    end)
+    end, { desc = 'Open recent files picker.' })
 
     -- toggle zen mode
     vim.keymap.set('n', '<leader>z', function() snacks.zen({
@@ -83,9 +83,6 @@ return {
         width = 160,
         height = 1,
       },
-    }) end)
-
-    -- toggle dim mode
-    -- vim.keymap.set('n', '<leader>d', function() snacks.dim({}) end)
+    }) end, { desc = 'Toggle zen mode.' })
   end
 }

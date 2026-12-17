@@ -13,4 +13,4 @@ iab code/ ``````<ESC>2hi
 
 " Toggle markdown rendering.
 " See: https://github.com/MeanderingProgrammer/render-markdown.nvim
-nnoremap <silent><leader>t :RenderMarkdown toggle<CR>
+nnoremap <silent><leader>mm :RenderMarkdown toggle<CR>
